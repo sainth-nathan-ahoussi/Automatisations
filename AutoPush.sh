@@ -1,6 +1,13 @@
 #!/usr/bin/bash
 #Automatisation of the processus of pushing things in a repository Github
 
+#N'oubliez pas de réaliser la commande chmod +x AutoPush.sh pour donner les permissions au script
+
+# Faire ces 2 lignes de commandes seulement si vous obtenez des problèmes de ligne au lancement du script cela est lié au format de ligne :
+# sudo apt install dos2unix
+# dos2unix AutoPush.sh 
+
+
 set -euo pipefail
 
 git rev-parse --is-inside-work-tree > /dev/null 2>&1 || {
