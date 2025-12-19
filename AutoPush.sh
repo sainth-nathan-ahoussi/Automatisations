@@ -22,4 +22,4 @@ git commit -m "$commitMessage"
 
 branch= $(git branch --show-current)
 echo "Push to the branch: $branch"
-git push origin "$branch"
+git push -u origin "$branch"
